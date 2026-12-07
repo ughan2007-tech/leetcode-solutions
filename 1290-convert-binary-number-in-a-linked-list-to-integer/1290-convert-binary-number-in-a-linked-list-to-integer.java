@@ -10,11 +10,11 @@
  */
 class Solution {
     public int getDecimalValue(ListNode head) {
-        int val=0;
+        int result=0;
         while(head!=null){
-            val=val*2+head.val;
+            result=result*2+head.val;
             head=head.next;
         }
-        return val;
+        return result;
     }
 }
